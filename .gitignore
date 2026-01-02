@@ -1,0 +1,8 @@
+# 排除大檔案
+*.xlsx
+*.csv
+*.ttc
+
+# 排除 Python 暫存
+__pycache__/
+.idea/
